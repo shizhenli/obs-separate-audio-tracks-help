@@ -21,7 +21,7 @@ Open the mixer, click the gear next to the desktop audio source, and choose Adva
 
 ## Check the recording format and track selection
 
-In Settings > Output > Recording, note whether the format is mkv or mp4 and which tracks are ticked. If you record multiple tracks, the player must support them. Test by remuxing the recording to mkv and selecting each track. If only one track plays, the other source was never written. Also confirm no filter on the source is set to mute or monitor only.
+In Settings > Output > Recording, note whether the format is mkv or mp4 and which tracks are ticked. If you record multiple tracks, the player must support them. Do not conclude that a source was never written just because one player outputs one track: first inspect the file's track list in the player's audio-track menu or with `ffprobe`, then switch to each track. A player can default to track 1 while other tracks exist. Also confirm no filter on the source is set to mute or monitor only.
 
 ## Verification test
 
@@ -31,8 +31,4 @@ Record ten seconds with the desktop source playing a known sound. Stop, open the
 
 Before changing Advanced Audio Properties, screenshot the track grid. If the fix fails, restore the original checkmarks and re-enable the previous format so your existing workflow keeps recording.
 
-If the meter still moves without source audio after these checks,
-
-![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your track grid and output settings so the **obs desktop audio** path can be diagnosed precisely.
+If the meter still moves without source audio after these checks, include the OBS version, output format, a screenshot of Advanced Audio Properties, and the `ffprobe` audio-stream list in your request. [Ask for help](/#consult) with your track grid and output settings so the **obs desktop audio** path can be diagnosed precisely.
