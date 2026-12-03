@@ -31,8 +31,6 @@ Record ten seconds with the source active. Stop, then open the recording in a pl
 
 Before changing more settings, export your current profile and scene collection so you can restore them if a test makes things worse. If a change breaks your setup, reimport the saved profile and start from the last working configuration.
 
-If the checks above do not restore capture,
+If the checks above do not restore capture, [ask for help](/#consult) with your track layout and output settings.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your track layout and output settings.

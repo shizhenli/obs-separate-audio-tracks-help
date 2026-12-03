@@ -31,8 +31,6 @@ Create a short 10-second recording with a known sound (e.g., game menu music). A
 
 If you changed multiple settings, revert to your last working scene collection (Scene Collection > Duplicate, then test). Keep a backup of your OBS profile before further edits.
 
-If the **capture card obs audio** still won't record after these checks,
+If the **capture card obs audio** still won't record after these checks, [ask for help](/#consult) with your OBS logs and a sample file.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your OBS logs and a sample file.

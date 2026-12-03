@@ -31,8 +31,6 @@ In Settings, Output, confirm the recording track selection matches the tracks yo
 
 Record ten seconds with the capture card source active and speak into the mic. Stop, then open the file in a multitrack editor. Expected result: the capture card waveform appears on its assigned track. If it does not, revisit the track check above.
 
-If the **obs capture card audio** still fails after these steps, keep a copy of your current scene collection before making further changes so you can roll back. For a guided diagnosis,
+If the **obs capture card audio** still fails after these steps, keep a copy of your current scene collection before making further changes so you can roll back. For a guided diagnosis, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

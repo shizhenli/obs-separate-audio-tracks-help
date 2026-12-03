@@ -33,8 +33,6 @@ Record a short clip while speaking and playing game audio. Stop recording, open 
 
 ## Rollback and Recovery
 
-If you changed track assignments, note the original settings before reverting. If a recording is already silent, the missing audio cannot be recovered from the file; re-record after fixing the routing. For a controlled diagnosis of your **obs audio input capture** setup,
+If you changed track assignments, note the original settings before reverting. If a recording is already silent, the missing audio cannot be recovered from the file; re-record after fixing the routing. For a controlled diagnosis of your **obs audio input capture** setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

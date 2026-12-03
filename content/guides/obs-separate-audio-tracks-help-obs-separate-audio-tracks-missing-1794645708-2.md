@@ -31,8 +31,6 @@ Record a 10-second clip while speaking into the mic and playing game audio. Stop
 
 If you changed track assignments and the recording is worse, revert to the previous track layout before saving. Keep a note of the original settings so you can restore them.
 
-If the track still does not appear after these checks,
+If the track still does not appear after these checks, [ask for help](/#consult) with your OBS log and a short sample recording.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your OBS log and a short sample recording.

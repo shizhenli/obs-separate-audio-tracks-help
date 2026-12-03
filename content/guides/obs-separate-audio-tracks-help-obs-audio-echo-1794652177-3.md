@@ -27,8 +27,6 @@ Record ten seconds while speaking and playing game audio. Stop, then open the fi
 
 Before changing more settings, export your current profile and scene collection. If a test makes things worse, import the backup to restore the previous state. Keep one working test recording as a reference.
 
-If the meter still moves while the file stays silent,
+If the meter still moves while the file stays silent, [ask for help](/#consult) with your OBS log and a short test clip.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your OBS log and a short test clip.

@@ -35,8 +35,6 @@ Record 10 seconds with the game and mic active. Open the file in a player that l
 
 Before changing output settings, export your scene collection. If a change makes things worse, re-import the export to restore the previous state.
 
-If the **obs computer audio** still does not appear in the file after these checks,
+If the **obs computer audio** still does not appear in the file after these checks, [ask for help](/#consult) with your output settings and a track listing.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your output settings and a track listing.

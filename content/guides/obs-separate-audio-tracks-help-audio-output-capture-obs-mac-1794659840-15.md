@@ -27,8 +27,6 @@ Record 10 seconds while speaking and playing game audio. Stop, then open the fil
 ## Rollback note
 If you changed track assignments and the recording worsens, reopen Advanced Audio Properties and restore the previous checkboxes. Keep a note of the original layout before editing.
 
-For a controlled diagnosis of your **audio output capture obs mac** setup,
+For a controlled diagnosis of your **audio output capture obs mac** setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

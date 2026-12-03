@@ -29,8 +29,6 @@ Record ten seconds while speaking and playing game audio. Stop, then open the fi
 
 ## Rollback and Recovery
 
-Before changing encoder or format, duplicate your current profile so you can restore it. If the test fails after changes, reload the saved profile and change only one setting at a time. If the meter still moves but the file stays silent,
+Before changing encoder or format, duplicate your current profile so you can restore it. If the test fails after changes, reload the saved profile and change only one setting at a time. If the meter still moves but the file stays silent, [ask for help](/#consult) with your OBS log and a short test recording.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your OBS log and a short test recording.

@@ -31,8 +31,6 @@ Create a short test recording: play a known sound (music or game audio) and spea
 
 Before changing settings, note your current track assignments. If a fix makes things worse, revert to the previous configuration. For persistent cases where the meter moves but the file is silent, the problem may be in the encoder or container—try a different format like MKV, then remux to MP4.
 
-If you are still stuck with **obs desktop audio not recording** after these checks,
+If you are still stuck with **obs desktop audio not recording** after these checks, [ask for help](/#consult) with your OBS logs and a sample file.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your OBS logs and a sample file.

@@ -31,8 +31,6 @@ Record 10 seconds with a constant sound from the app. Stop, then open the file i
 
 If a change makes things worse, revert the track checkboxes and output settings to their previous state before testing again. Keep a backup of your scene collection so you can restore it.
 
-If the meter still moves but the file stays silent after these checks,
+If the meter still moves but the file stays silent after these checks, [ask for help](/#consult) with your track layout and source list.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your track layout and source list.

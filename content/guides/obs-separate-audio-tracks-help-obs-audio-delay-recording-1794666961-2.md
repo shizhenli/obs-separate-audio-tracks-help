@@ -29,8 +29,6 @@ Record 10 seconds while speaking and moving game audio. Stop, open the file in a
 
 ## Rollback and recovery
 
-Before further edits, export your scene collection or note the original track and offset values. If a change makes things worse, restore those values and retest. For a guided diagnosis,
+Before further edits, export your scene collection or note the original track and offset values. If a change makes things worse, restore those values and retest. For a guided diagnosis, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

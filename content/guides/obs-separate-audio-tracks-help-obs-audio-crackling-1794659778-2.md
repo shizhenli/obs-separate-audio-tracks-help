@@ -27,8 +27,6 @@ Record 10 seconds while speaking and playing game audio. Open the file in a play
 ## Rollback and recovery
 Before changing more settings, export your current scene collection via Scene Collection > Export. If a change makes things worse, import the backup to restore your previous track layout. Then repeat the short test to confirm the source is captured.
 
-If the meter still moves but the file has no source audio after these checks,
+If the meter still moves but the file has no source audio after these checks, [ask for help](/#consult) with your OBS log and a sample recording.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your OBS log and a sample recording.

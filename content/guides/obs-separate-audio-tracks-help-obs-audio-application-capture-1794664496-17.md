@@ -33,8 +33,6 @@ Record fifteen seconds with the game audible. Stop, open the file in a player th
 
 ## Rollback note
 
-If the test file is still silent, revert the track assignments you changed and return to the previous settings before trying a different output mode, so you can compare results cleanly. For a guided diagnosis of your **obs audio application capture** setup,
+If the test file is still silent, revert the track assignments you changed and return to the previous settings before trying a different output mode, so you can compare results cleanly. For a guided diagnosis of your **obs audio application capture** setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ Make a ten-second test recording with the application playing sound. Stop, then 
 
 Before further changes, note your current track checkboxes and output settings. If a change makes things worse, restore those exact values. For **application audio capture obs**, keep one source per application and avoid duplicating tracks until the test file confirms audio.
 
-If the test still fails,
+If the test still fails, [ask for help](/#consult) with your track settings and test result.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your track settings and test result.

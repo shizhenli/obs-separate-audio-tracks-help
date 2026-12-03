@@ -35,8 +35,6 @@ Record a short clip, then play it back in a player that shows track selection, o
 
 If a change makes things worse, revert the Advanced Audio Properties track assignments to their previous state and restore the prior output track selection before testing again. Keep a note of the working track numbers so you can return to them.
 
-If the meter still moves while the file stays silent after these checks,
+If the meter still moves while the file stays silent after these checks, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

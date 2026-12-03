@@ -31,8 +31,6 @@ Record ten seconds while speaking and triggering game audio. Stop, open the file
 
 If a recent change caused this, restore your previous Audio Properties settings before making further edits. Keep a screenshot of working settings so you can revert quickly.
 
-For a controlled diagnosis of your **obs audio output capture** setup,
+For a controlled diagnosis of your **obs audio output capture** setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

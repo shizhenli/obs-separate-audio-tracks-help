@@ -31,8 +31,6 @@ Record ten seconds with the plugin bypassed and the correct track ticked. Stop, 
 
 Before changing more settings, export your scene collection so you can restore it. If a plugin change breaks routing, remove the plugin, restart OBS, and re-import the scene collection to return to a known working state.
 
-If the meter still moves but no source audio reaches the file after these checks,
+If the meter still moves but no source audio reaches the file after these checks, [ask for help](/#consult) with your filter list and track assignments.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your filter list and track assignments.

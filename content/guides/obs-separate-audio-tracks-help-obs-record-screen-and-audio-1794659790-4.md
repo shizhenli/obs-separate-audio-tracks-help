@@ -29,8 +29,6 @@ Record 10 seconds while speaking and playing game audio. Stop and open the file 
 
 ## Rollback and recovery
 
-If you changed multiple settings, revert to your previous output configuration and reapply one change at a time. Keep a backup of your OBS profile before further edits. For a structured diagnosis of **obs record screen and audio**,
+If you changed multiple settings, revert to your previous output configuration and reapply one change at a time. Keep a backup of your OBS profile before further edits. For a structured diagnosis of **obs record screen and audio**, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

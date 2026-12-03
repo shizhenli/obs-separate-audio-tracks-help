@@ -29,8 +29,6 @@ Record 10 seconds while speaking and triggering game audio. Stop, then open the 
 
 ## Rollback Note
 
-If you changed multiple settings, revert to your previous Output and Advanced Audio Properties configuration before retesting, so you can isolate which change restored audio. For a controlled diagnosis of your **mac audio capture obs** setup,
+If you changed multiple settings, revert to your previous Output and Advanced Audio Properties configuration before retesting, so you can isolate which change restored audio. For a controlled diagnosis of your **mac audio capture obs** setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

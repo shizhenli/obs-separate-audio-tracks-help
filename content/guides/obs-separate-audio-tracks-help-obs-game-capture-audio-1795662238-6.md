@@ -31,8 +31,6 @@ Record ten seconds of gameplay with the meter visible. Stop, open the file in a 
 
 If you changed track assignments and the result is worse, restore your previous Advanced Audio Properties settings and recorded-track selection, then retest one change at a time.
 
-If the meter still moves but the file stays silent, the issue is likely in how the **obs game capture audio** route is assigned rather than the source itself. For a guided review,
+If the meter still moves but the file stays silent, the issue is likely in how the **obs game capture audio** route is assigned rather than the source itself. For a guided review, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

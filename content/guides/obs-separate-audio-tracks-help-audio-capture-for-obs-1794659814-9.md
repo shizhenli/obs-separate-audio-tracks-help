@@ -33,8 +33,6 @@ Record 15 seconds with the game and mic active. Stop, then open the file in VLC 
 
 ## Rollback and Recovery
 
-If a change makes things worse, revert the last setting only—do not reset all of OBS. Keep a backup of your scene collection before further edits. If the test still fails,
+If a change makes things worse, revert the last setting only—do not reset all of OBS. Keep a backup of your scene collection before further edits. If the test still fails, [ask for help](/#consult) with your OBS log and the track list from VLC.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your OBS log and the track list from VLC.

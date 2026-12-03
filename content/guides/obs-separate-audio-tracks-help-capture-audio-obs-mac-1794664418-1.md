@@ -29,8 +29,6 @@ Record a 10-second clip while speaking and playing game audio. Stop recording an
 
 ## Rollback and Recovery
 
-If you changed track assignments and the problem persists, revert to the last working configuration by resetting OBS audio settings to default (Settings > Audio > Reset). Then reapply changes one at a time. For persistent **capture audio obs mac** issues,
+If you changed track assignments and the problem persists, revert to the last working configuration by resetting OBS audio settings to default (Settings > Audio > Reset). Then reapply changes one at a time. For persistent **capture audio obs mac** issues, [ask for help](/#consult) with your OBS logs and a sample file.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your OBS logs and a sample file.

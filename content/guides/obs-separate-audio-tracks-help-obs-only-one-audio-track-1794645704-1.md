@@ -27,8 +27,6 @@ Record a short clip with both sources active. Open the file in a player that sho
 ## Rollback note
 Before further edits, export your current profile so you can restore it. If a change makes things worse, reimport that profile and retest one variable at a time.
 
-If the verification still fails,
+If the verification still fails, [ask for help](/#consult) with your log and track settings.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your log and track settings.

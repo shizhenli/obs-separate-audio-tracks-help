@@ -35,8 +35,6 @@ Record ten seconds while speaking. Stop. Open the file in a player that shows au
 
 If a recent change caused this, revert the track assignment and output settings to their previous values before retesting, so you compare like with like.
 
-If the meter still moves and the file stays silent after these checks,
+If the meter still moves and the file stays silent after these checks, [ask for help](/#consult) with your OBS log and a short sample recording.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your OBS log and a short sample recording.

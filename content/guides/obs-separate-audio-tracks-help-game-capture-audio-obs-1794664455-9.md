@@ -31,8 +31,6 @@ Record 10 seconds with the game and mic active. Open the file in a player that s
 
 If you changed track assignments and lost mic audio, revert to the previous Advanced Audio Properties settings and re-check only the intended tracks. Keep a screenshot of working settings before further edits.
 
-If the meter still moves but the file stays silent after these checks, the problem is likely a corrupted profile or conflicting plugin. For a guided diagnosis of your exact **game capture audio obs** setup,
+If the meter still moves but the file stays silent after these checks, the problem is likely a corrupted profile or conflicting plugin. For a guided diagnosis of your exact **game capture audio obs** setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

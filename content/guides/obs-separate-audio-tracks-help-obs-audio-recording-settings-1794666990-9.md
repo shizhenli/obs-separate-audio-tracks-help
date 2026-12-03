@@ -29,8 +29,6 @@ Record ten seconds while speaking and triggering game sound. Stop, open the file
 
 ## Rollback if the test fails
 
-Revert the last output or encoder change, restore the previous track layout, and record again before making further edits. If the source still does not appear,
+Revert the last output or encoder change, restore the previous track layout, and record again before making further edits. If the source still does not appear, [ask for help](/#consult) with your track layout and format details.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your track layout and format details.

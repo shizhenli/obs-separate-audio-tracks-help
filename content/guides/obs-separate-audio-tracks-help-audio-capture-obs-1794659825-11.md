@@ -31,8 +31,6 @@ Record ten seconds with the game audio and mic active. Stop, open the file in VL
 
 If you changed track assignments and the new recording is worse, restore the previous track layout and re-record a short test. Keep the original file untouched until the new test passes.
 
-If the track assignment is correct and the file is still silent,
+If the track assignment is correct and the file is still silent, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

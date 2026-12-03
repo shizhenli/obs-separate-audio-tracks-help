@@ -29,8 +29,6 @@ Record a 10-second clip with both sources active. Play it back in a media player
 
 ## Rollback and Recovery
 
-Before changing settings, export your current profile via Profile > Export. If the fix does not work, re-import the profile to restore your previous configuration. If you need guided help,
+Before changing settings, export your current profile via Profile > Export. If the fix does not work, re-import the profile to restore your previous configuration. If you need guided help, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

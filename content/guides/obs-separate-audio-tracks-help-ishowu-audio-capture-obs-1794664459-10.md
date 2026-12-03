@@ -31,8 +31,6 @@ Record 15 seconds with a known sound, then play the file in a player that shows 
 
 Before changing more settings, export your current OBS profile so you can restore it. If a test makes things worse, reimport that profile and return to the last working configuration.
 
-If the meter still moves while the file stays silent after these checks,
+If the meter still moves while the file stays silent after these checks, [ask for help](/#consult) with your track map and macOS routing details. For **ishowu audio capture obs** setups, confirm the source and output track numbers match before anything else.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your track map and macOS routing details. For **ishowu audio capture obs** setups, confirm the source and output track numbers match before anything else.

@@ -30,8 +30,6 @@ Record ten seconds with the application playing a known sound and speak into the
 ## Rollback note
 If you changed multiple audio settings, revert to your last working scene collection backup before retesting. This isolates the fix.
 
-If the meter still moves but the file stays silent after these checks,
+If the meter still moves but the file stays silent after these checks, [ask for help](/#consult) with your OBS log and a short test recording.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your OBS log and a short test recording.

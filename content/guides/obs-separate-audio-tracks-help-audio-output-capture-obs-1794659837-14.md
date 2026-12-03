@@ -31,8 +31,6 @@ Record ten seconds with the game and mic active. Stop, open the file in a player
 
 Before changing more settings, export your current scene collection so you can restore it. If a change makes things worse, re-import that export. Keep one known-good recording as a baseline so you can compare track layouts after each edit.
 
-If the track boxes and monitoring settings are correct but the file still lacks the source,
+If the track boxes and monitoring settings are correct but the file still lacks the source, [ask for help](/#consult) with your OBS log and a sample recording.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your OBS log and a sample recording.

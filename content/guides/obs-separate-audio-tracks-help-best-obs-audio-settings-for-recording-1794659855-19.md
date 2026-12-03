@@ -29,8 +29,6 @@ Record 15 seconds with game audio and mic both active. Stop, then open the file 
 
 ## Rollback Note
 
-If the test fails, revert the track checkboxes and encoder/container changes to your previous values, then re-record. Keep a screenshot of your original settings to restore quickly. If the source still will not capture after these checks,
+If the test fails, revert the track checkboxes and encoder/container changes to your previous values, then re-record. Keep a screenshot of your original settings to restore quickly. If the source still will not capture after these checks, [ask for help](/#consult) with your Output and Advanced Audio Properties screenshots.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your Output and Advanced Audio Properties screenshots.

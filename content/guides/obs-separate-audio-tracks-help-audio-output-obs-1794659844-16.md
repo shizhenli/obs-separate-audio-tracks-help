@@ -31,8 +31,6 @@ Record 10 seconds with speech and game sound. Stop and open the file in a player
 
 If you changed multiple settings, revert to your last working profile via Profile > Duplicate, then reapply one change at a time. This isolates which setting caused the missing audio.
 
-If the meter still moves but the file lacks source audio after these checks, the issue may be in the **audio output obs** routing or encoder configuration. For a guided diagnosis,
+If the meter still moves but the file lacks source audio after these checks, the issue may be in the **audio output obs** routing or encoder configuration. For a guided diagnosis, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

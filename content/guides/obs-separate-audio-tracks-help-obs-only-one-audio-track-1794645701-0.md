@@ -31,8 +31,6 @@ Record 20 seconds with both game audio and mic active. Open the file in a player
 
 If a test recording sounds wrong after your changes, restore your previous track assignments in Advanced Audio Properties and re-enable only track 1 in Output settings. This returns you to the known state before diagnosis.
 
-If the track list still shows one entry after these checks,
+If the track list still shows one entry after these checks, [ask for help](/#consult) with your Output settings and a screenshot of Advanced Audio Properties.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your Output settings and a screenshot of Advanced Audio Properties.

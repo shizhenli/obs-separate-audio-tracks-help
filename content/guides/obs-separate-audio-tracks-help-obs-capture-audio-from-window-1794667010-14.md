@@ -29,8 +29,6 @@ Create a fresh scene with only the window capture and one track enabled. Record 
 
 ## Rollback and recovery
 
-Before changing more settings, export your scene collection so you can restore it. If a test makes things worse, re-import the export and return to the last working configuration. For a guided diagnosis of your **obs capture audio from window** setup,
+Before changing more settings, export your scene collection so you can restore it. If a test makes things worse, re-import the export and return to the last working configuration. For a guided diagnosis of your **obs capture audio from window** setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

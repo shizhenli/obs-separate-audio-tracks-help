@@ -33,8 +33,6 @@ Record ten seconds with the game and mic active. Stop, open the file in a player
 
 ## Rollback and recovery
 
-Before changing more settings, export your current profile so you can restore it. If a change makes things worse, reimport that profile and retest one variable at a time. For a guided diagnosis,
+Before changing more settings, export your current profile so you can restore it. If a change makes things worse, reimport that profile and retest one variable at a time. For a guided diagnosis, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

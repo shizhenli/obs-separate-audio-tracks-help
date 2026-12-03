@@ -31,8 +31,6 @@ Record 15 seconds with the game sound and mic active. Play the file in a player 
 
 Before changing more settings, export your current profile (Profile > Export) so you can restore it if a track change makes things worse. If the test fails, revert to the exported profile and revisit the track checkmarks.
 
-For a focused review of your **application audio output capture obs** setup,
+For a focused review of your **application audio output capture obs** setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

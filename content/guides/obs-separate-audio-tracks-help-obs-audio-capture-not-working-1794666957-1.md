@@ -31,8 +31,6 @@ Record ten seconds with the game audio and mic both active. Stop, then open the 
 
 Before changing more settings, export your current profile so you can restore it. If a change makes things worse, reimport that profile and redo one adjustment at a time. This keeps the diagnosis controlled rather than cumulative.
 
-If the meter still moves while the file stays silent after these checks, the **obs audio capture not working** symptom usually sits in track routing rather than the source itself. For a guided review of your setup,
+If the meter still moves while the file stays silent after these checks, the **obs audio capture not working** symptom usually sits in track routing rather than the source itself. For a guided review of your setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

@@ -29,8 +29,6 @@ Record ten seconds with the game audio and mic both active. Stop, then inspect t
 
 ## Rollback Note
 
-If you changed multiple settings, revert to your previous track layout and reapply one change at a time. This keeps the working mic track intact while you isolate the missing source. For a guided review of your **obs capture computer audio** setup,
+If you changed multiple settings, revert to your previous track layout and reapply one change at a time. This keeps the working mic track intact while you isolate the missing source. For a guided review of your **obs capture computer audio** setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

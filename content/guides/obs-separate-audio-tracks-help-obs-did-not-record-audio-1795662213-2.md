@@ -27,8 +27,6 @@ Create a short 10-second recording while speaking and playing game audio. Stop, 
 ## Rollback and recovery
 If a change makes things worse, revert the Advanced Audio Properties track checkboxes and the Output track count to their previous values before testing again. Keep a note of the working combination so you can restore it quickly.
 
-If the verification still fails,
+If the verification still fails, [ask for help](/#consult) with your track numbers and output settings.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your track numbers and output settings.

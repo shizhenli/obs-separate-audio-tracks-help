@@ -33,8 +33,6 @@ Record ten seconds with the game audio and mic active. Stop, then open the file 
 
 ## Rollback note
 
-If a recent change caused this, revert your last Output or Advanced Audio Properties edit before testing further. Keep a note of the original settings so you can restore them. For a guided diagnosis of your specific **obs capture audio mac** setup,
+If a recent change caused this, revert your last Output or Advanced Audio Properties edit before testing further. Keep a note of the original settings so you can restore them. For a guided diagnosis of your specific **obs capture audio mac** setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

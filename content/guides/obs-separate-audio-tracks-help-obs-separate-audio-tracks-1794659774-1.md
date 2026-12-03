@@ -31,8 +31,6 @@ Record 10 seconds with both sources active. Stop and open the file in a player t
 
 If you changed track assignments and the recording is worse, revert to your previous track layout in Advanced Audio Properties and Output settings. Keep a note of working settings before experimenting.
 
-For a controlled diagnosis of your **obs separate audio tracks** setup,
+For a controlled diagnosis of your **obs separate audio tracks** setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

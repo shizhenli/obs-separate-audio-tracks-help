@@ -27,8 +27,6 @@ Record ten seconds with the game audio playing and speak into the mic. Stop and 
 ## Rollback and Recovery
 Before changing more settings, export your current profile or note the original track assignments. If a change makes things worse, restore the previous profile and reapply one adjustment at a time. This keeps the **desktop audio obs** setup recoverable.
 
-If the meter still moves while the recorded track stays empty after these checks,
+If the meter still moves while the recorded track stays empty after these checks, [ask for help](/#consult) with your track grid and output settings.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your track grid and output settings.

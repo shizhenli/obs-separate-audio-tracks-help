@@ -31,8 +31,6 @@ If you changed track assignments and the recording still fails, revert to a sing
 
 After fixing the mapping, record 10 seconds and confirm both tracks appear and contain audio in VLC. This confirms **obs how to record audio from computer** is working as expected.
 
-If the meter still moves but the file stays silent,
+If the meter still moves but the file stays silent, [ask for help](/#consult) with your OBS log and a sample file.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your OBS log and a sample file.

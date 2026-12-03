@@ -29,8 +29,6 @@ Record 20 seconds: count aloud while the game plays. Stop, open the file in an e
 
 ## Rollback and recovery
 
-Before changing more settings, duplicate your scene collection or export a backup. If a change makes things worse, restore the backup and reapply one adjustment at a time. If the silent track persists after these checks,
+Before changing more settings, duplicate your scene collection or export a backup. If a change makes things worse, restore the backup and reapply one adjustment at a time. If the silent track persists after these checks, [ask for help](/#consult) with your OBS log and a short test recording.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your OBS log and a short test recording.

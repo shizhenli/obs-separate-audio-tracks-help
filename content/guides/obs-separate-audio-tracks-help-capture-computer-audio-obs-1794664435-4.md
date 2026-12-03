@@ -30,8 +30,6 @@ Record 10 seconds of known audio (game sound plus speech). Stop, then open the f
 ## Rollback note
 If you changed multiple settings, revert to your last working profile via Profile > Duplicate before testing again, so you can compare behavior cleanly.
 
-If the meter still moves but the file lacks source audio after these checks, the issue may be a corrupt profile or conflicting plugin. For a guided diagnosis of your **capture computer audio obs** setup,
+If the meter still moves but the file lacks source audio after these checks, the issue may be a corrupt profile or conflicting plugin. For a guided diagnosis of your **capture computer audio obs** setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ Record 20 seconds while speaking or playing game audio. Stop, then open the file
 
 If a recent change caused this, revert the track assignments and output settings to their previous values before retesting, so you do not stack fixes.
 
-If the meter still moves but the file stays silent after these checks,
+If the meter still moves but the file stays silent after these checks, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

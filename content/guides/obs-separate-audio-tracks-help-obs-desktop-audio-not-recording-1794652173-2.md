@@ -31,8 +31,6 @@ Record ten seconds with desktop audio playing and your mic muted. Stop, open the
 
 Before editing Advanced Audio Properties, screenshot your current track assignments. If the test fails, restore those exact checkboxes so you return to a known state rather than stacking changes.
 
-If the mismatch persists after these checks,
+If the mismatch persists after these checks, [ask for help](/#consult) with your track assignments and output settings.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your track assignments and output settings.

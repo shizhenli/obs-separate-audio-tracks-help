@@ -6,6 +6,7 @@ seo_description: "Fix OBS desktop audio that shows a moving meter but records si
 keywords:
   - "obs desktop audio"
 date: 2026-11-29T11:02:34+08:00
+lastmod: 2026-11-29T21:23:22+08:00
 publishDate: 2026-11-29T11:02:34+08:00
 draft: false
 categories:

@@ -31,8 +31,6 @@ Record 20 seconds of gameplay with the mic muted, then open the file in a player
 
 If a change makes things worse, restore your previous Advanced Audio Properties and Output settings before continuing, so you always have a known working baseline.
 
-For a guided diagnosis of your exact setup,
+For a guided diagnosis of your exact setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ Create a short test recording: speak into the mic and play game audio for ten se
 
 If you changed multiple settings, revert to your previous configuration by reloading a saved profile or scene collection. This prevents compounding errors. After restoring, apply one change at a time and retest.
 
-For a controlled diagnosis of your **obs recording audio** setup,
+For a controlled diagnosis of your **obs recording audio** setup, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

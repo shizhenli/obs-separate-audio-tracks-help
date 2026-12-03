@@ -33,8 +33,6 @@ Create a fresh scene with only the mic. Record five seconds, then open the file 
 
 Before editing further, duplicate your scene collection (Scene Collection > Duplicate) so you can restore it. If a change makes things worse, switch back to the duplicate and reapply one setting at a time. Keep the original recording files untouched until you confirm the fix.
 
-If the checks above do not isolate the track,
+If the checks above do not isolate the track, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).

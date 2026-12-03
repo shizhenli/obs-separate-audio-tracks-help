@@ -31,8 +31,6 @@ Record 10 seconds with the source active, stop, and open the file in QuickTime o
 
 If a recent change caused this, restore your previous OBS profile via Profile > Import or revert the last audio routing edit, then retest. Keep a known-good profile export before further changes.
 
-If the track mapping and permissions both check out and the file is still silent,
+If the track mapping and permissions both check out and the file is still silent, [ask for help](/#consult) with your OBS version, macOS version, and a short test recording.
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult) with your OBS version, macOS version, and a short test recording.

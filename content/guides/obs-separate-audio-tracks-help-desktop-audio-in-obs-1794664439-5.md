@@ -31,8 +31,6 @@ Record 10 seconds of game audio with the mic muted. Stop, then open the file in 
 
 If you changed track assignments and the result is worse, revert to your previous track layout before continuing. Keep a note of which track held desktop audio so you can restore it.
 
-If the meter still moves but the file has no source audio after these checks, the issue may be in output routing or encoder settings. For a controlled diagnosis of **desktop audio in obs**,
+If the meter still moves but the file has no source audio after these checks, the issue may be in output routing or encoder settings. For a controlled diagnosis of **desktop audio in obs**, [ask for help](/#consult).
 
 ![An OBS audio mixer showing separate microphone and desktop tracks](/images/service-detail-960.webp "OBS audio track routing check")
-
-[Ask for help](/#consult).
