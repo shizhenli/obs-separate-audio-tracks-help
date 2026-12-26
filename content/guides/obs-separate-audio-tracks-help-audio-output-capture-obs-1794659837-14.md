@@ -1,13 +1,13 @@
 ---
-title: "Audio Output Capture OBS: Meter Moves, Recording Has No Desktop Audio"
+title: "Audio Output Capture in OBS: Fix Unrecorded System Audio"
 description: "Trace why OBS desktop audio meters move while the recording stays silent: track routing, monitoring, and a verification pass that proves the fix."
-seo_title: "Audio Output Capture OBS: Meter Moves but Recording Is Silent"
+seo_title: "Audio Output Capture OBS: Fix Unrecorded System Audio"
 seo_description: "Trace why OBS desktop audio meters move while the recording stays silent: track routing, monitoring, and a verification pass that proves the fix."
 keywords:
   - "audio output capture obs"
 date: "2026-11-18T09:02:35+08:00"
 publishDate: "2026-11-18T09:02:35+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Video Recording"

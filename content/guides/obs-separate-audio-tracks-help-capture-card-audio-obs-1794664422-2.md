@@ -1,13 +1,13 @@
 ---
-title: "Capture Card Audio OBS: Meter Moves but Recording Has No Sound"
+title: "Capture Card Audio in OBS: Fix HDMI Sound Missing From Recordings"
 description: "Diagnose capture card audio in OBS when the mixer meter moves but the recording is silent: track routing, monitoring, device selection, and verification steps."
-seo_title: "Capture Card Audio OBS: Meter Moves, Recording Is Silent"
+seo_title: "Capture Card Audio OBS: Fix Missing HDMI Recording Sound"
 seo_description: "Diagnose capture card audio in OBS when the mixer meter moves but the recording is silent: track routing, monitoring, device selection, and verification steps."
 keywords:
   - "capture card audio obs"
 date: "2026-11-21T14:58:41+08:00"
 publishDate: "2026-11-21T14:58:41+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Video Recording"

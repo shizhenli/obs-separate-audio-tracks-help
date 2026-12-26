@@ -1,13 +1,13 @@
 ---
-title: "Audio Plugin for OBS: Meter Moves, Recording Has No Source Audio"
+title: "Audio Plugin for OBS: Route Virtual Devices and Filters to Recordings"
 description: "Diagnose an OBS audio plugin that shows meter movement but records silence: check track routing, plugin filters, and capture type, then verify safely."
-seo_title: "Audio Plugin for OBS: Meter Moves but No Source Audio Recorded"
+seo_title: "Audio Plugin for OBS: Route Virtual Audio to Files"
 seo_description: "Diagnose an OBS audio plugin that shows meter movement but records silence: check track routing, plugin filters, and capture type, then verify safely."
 keywords:
   - "audio plugin for obs"
 date: "2026-11-18T12:03:25+08:00"
 publishDate: "2026-11-18T12:03:25+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Video Recording"

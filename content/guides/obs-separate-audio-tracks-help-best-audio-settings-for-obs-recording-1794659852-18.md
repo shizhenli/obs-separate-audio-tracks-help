@@ -1,13 +1,13 @@
 ---
-title: "OBS Meter Moves but Recording Is Silent: Fix Audio Track Routing"
+title: "Best Audio Settings for OBS Recording: Multi-Track Setup Guide"
 description: "Diagnose why OBS meters move while recordings stay silent: check track routing, Advanced Audio Properties, and verify with ffprobe before re-recording."
-seo_title: "OBS Audio Settings for Recording: Meter Moves, File Silent"
+seo_title: "Best Audio Settings for OBS Recording: Track Setup"
 seo_description: "Diagnose why OBS meters move while recordings stay silent: check track routing, Advanced Audio Properties, and verify with ffprobe before re-recording."
 keywords:
   - "best audio settings for obs recording"
 date: "2026-11-21T14:58:41+08:00"
 publishDate: "2026-11-21T14:58:41+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Video Recording"

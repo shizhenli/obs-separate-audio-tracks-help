@@ -1,13 +1,13 @@
 ---
-title: "OBS Application Audio Capture Not Working: Meter Moves, File Silent"
+title: "OBS Application Audio Capture Not Working: Fix Silent App Tracks"
 description: "Diagnose OBS Application Audio Capture when the meter moves but the recording is silent: track routing, monitor settings, and a verification pass."
-seo_title: "OBS Application Audio Capture Not Working: Fix Silent Recordings"
+seo_title: "OBS Application Audio Capture Not Working: Track Fix"
 seo_description: "Diagnose OBS Application Audio Capture when the meter moves but the recording is silent: track routing, monitor settings, and a verification pass."
 keywords:
   - "obs application audio capture not working"
 date: "2026-11-15T18:46:08+08:00"
 publishDate: "2026-11-15T18:46:08+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Video Recording"

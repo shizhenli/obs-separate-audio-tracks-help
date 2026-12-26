@@ -1,13 +1,13 @@
 ---
-title: "Game Audio Capture OBS: Meter Moves but the Recording Is Silent"
+title: "Game Audio Capture in OBS: Isolate and Record Missing Game Sound"
 description: "Diagnose why OBS shows game audio on the meter but records silence, with track routing checks, log inspection, and a safe rollback path."
-seo_title: "Game Audio Capture OBS: Fix a Silent Game Track in Recordings"
+seo_title: "Game Audio Capture OBS: Fix Missing Game Sound"
 seo_description: "Diagnose why OBS shows game audio on the meter but records silence, with track routing checks, log inspection, and a safe rollback path."
 keywords:
   - "game audio capture obs"
 date: "2026-11-21T15:05:00+08:00"
 publishDate: "2026-11-21T15:05:00+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Video Recording"

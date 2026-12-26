@@ -1,13 +1,13 @@
 ---
-title: "OBS Mac Desktop Audio Captured but Missing From Recording"
+title: "OBS Audio Capture on Mac: Fix Missing Desktop Sound in Recordings"
 description: "Diagnose why OBS on macOS shows desktop audio meters but records silence, then fix track routing, permissions, and output settings safely."
-seo_title: "OBS Mac Desktop Audio: Meter Moves, File Silent"
+seo_title: "OBS Audio Capture on Mac: Fix Missing Desktop Sound"
 seo_description: "Diagnose why OBS on macOS shows desktop audio meters but records silence, then fix track routing, permissions, and output settings safely."
 keywords:
   - "audio capture mac obs"
 date: "2026-11-17T10:02:31+08:00"
 publishDate: "2026-11-17T10:02:31+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Video Recording"

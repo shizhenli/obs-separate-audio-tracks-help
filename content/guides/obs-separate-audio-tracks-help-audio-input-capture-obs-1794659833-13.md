@@ -1,13 +1,13 @@
 ---
-title: "Audio Input Capture OBS: Meter Moves but the Recording Has No Source Audio"
+title: "Audio Input Capture in OBS: Fix Silent Mic and Line-In Tracks"
 description: "Trace why an OBS audio input capture source meters correctly but records silence: track routing, monitoring, device conflicts, and a verified fix."
-seo_title: "Audio Input Capture OBS: Meter Moves, Recording Is Silent"
+seo_title: "Audio Input Capture OBS: Fix Silent Mic Tracks"
 seo_description: "Trace why an OBS audio input capture source meters correctly but records silence: track routing, monitoring, device conflicts, and a verified fix."
 keywords:
   - "audio input capture obs"
 date: "2026-11-18T08:02:42+08:00"
 publishDate: "2026-11-18T08:02:42+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Video Recording"

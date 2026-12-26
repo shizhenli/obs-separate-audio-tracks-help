@@ -1,13 +1,13 @@
 ---
 title: "OBS Audio Not Recording on One Track: Fix a Silent Multi-Track Source"
 description: "Diagnose why OBS audio is not recording on one track while other tracks work, then repair routing, verify the file, and roll back safely."
-seo_title: "OBS Audio Not Recording: Fix One Silent Track in Multi-Track Files"
+seo_title: "OBS Audio Not Recording: Fix a Silent Multi-Track Source"
 seo_description: "Diagnose why OBS audio is not recording on one track while other tracks work, then repair routing, verify the file, and roll back safely."
 keywords:
   - "obs audio not recording"
 date: "2026-11-24T09:02:38+08:00"
 publishDate: "2026-11-24T09:02:38+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Video Recording"

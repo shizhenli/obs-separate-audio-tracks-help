@@ -1,13 +1,13 @@
 ---
-title: "OBS Discord Audio: Meter Moves but Recording Is Silent"
+title: "How to Record Discord Audio in OBS on a Separate Track"
 description: "Diagnose why OBS meters move for Discord audio while the recording stays silent, then fix track routing, monitor-only sources, and encoder settings safely."
-seo_title: "OBS Discord Audio Silent in Recording: Track Routing Fix"
+seo_title: "Record Discord Audio in OBS: Separate Track Setup"
 seo_description: "Diagnose why OBS meters move for Discord audio while the recording stays silent, then fix track routing, monitor-only sources, and encoder settings safely."
 keywords:
   - "obs how to record discord audio"
 date: "2026-12-04T09:03:12+08:00"
 publishDate: "2026-12-04T09:03:12+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Video Recording"

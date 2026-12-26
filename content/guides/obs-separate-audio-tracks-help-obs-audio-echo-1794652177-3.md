@@ -1,13 +1,13 @@
 ---
-title: "OBS Audio Echo: Meter Moves but the Recording Has No Source Audio"
+title: "OBS Audio Echo in Recordings: Stop Doubled Mic and Monitoring Loops"
 description: "Trace why OBS audio echo shows a moving meter while the recording stays silent, with track routing checks, log commands, and a safe rollback."
-seo_title: "OBS Audio Echo: Meter Moves, Recording Has No Source Audio"
+seo_title: "OBS Audio Echo: Stop Doubled Mic and Monitor Loops"
 seo_description: "Trace why OBS audio echo shows a moving meter while the recording stays silent, with track routing checks, log commands, and a safe rollback."
 keywords:
   - "obs audio echo"
 date: "2026-11-15T18:46:08+08:00"
 publishDate: "2026-11-15T18:46:08+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Video Recording"

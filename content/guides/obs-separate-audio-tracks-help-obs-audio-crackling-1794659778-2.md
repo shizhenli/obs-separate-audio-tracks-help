@@ -1,13 +1,13 @@
 ---
-title: "OBS Audio Crackling: Meter Moves but the Recording Has No Source Audio"
+title: "OBS Audio Crackling in Recordings: Fix Sample Rate and Buffer Glitches"
 description: "Diagnose OBS audio crackling when meters move but recordings lose source audio: buffer checks, sample rate alignment, track routing, and rollback steps."
-seo_title: "OBS Audio Crackling: Fix Meter Moves but No Source Audio"
+seo_title: "OBS Audio Crackling: Fix Buffer and Sample Rate Glitches"
 seo_description: "Diagnose OBS audio crackling when meters move but recordings lose source audio: buffer checks, sample rate alignment, track routing, and rollback steps."
 keywords:
   - "obs audio crackling"
 date: "2026-11-15T18:46:08+08:00"
 publishDate: "2026-11-15T18:46:08+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Video Recording"

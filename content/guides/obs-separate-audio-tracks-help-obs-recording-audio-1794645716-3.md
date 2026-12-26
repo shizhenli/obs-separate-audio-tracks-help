@@ -1,13 +1,13 @@
 ---
 title: "OBS Recording Audio Silent While the Mixer Meter Moves: Track Routing Fix"
 description: "Diagnose OBS recording audio that plays in the mixer but lands silent in the file. Check track routing, Advanced Audio Properties, and verify with a test clip."
-seo_title: "OBS Recording Audio Silent: Fix Meter Moves, File Has No Sound"
+seo_title: "OBS Recording Audio Silent: Mixer Moves, No File Sound"
 seo_description: "Diagnose OBS recording audio that plays in the mixer but lands silent in the file. Check track routing, Advanced Audio Properties, and verify with a test clip."
 keywords:
   - "obs recording audio"
 date: "2026-11-14T19:26:42+08:00"
 publishDate: "2026-11-14T19:26:42+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Video Recording"
